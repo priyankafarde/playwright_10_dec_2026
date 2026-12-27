@@ -13,5 +13,3 @@ test.beforeEach(async () => {
 test(`verify test 1`,async ({page})=>{
 
     console.log("Testcase 1");
-
-});
